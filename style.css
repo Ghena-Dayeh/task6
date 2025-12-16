@@ -1,0 +1,229 @@
+
+:root {
+    --accent: rgb(197, 74, 94);
+    --muted: #666;
+    --card-bg: #fff;
+    --page-bg: #faf7f7;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    /* font-family: "Segoe UI", Tahoma, Arial, sans-serif; */
+    font-family: sans-serif;
+}
+
+body.page-root {
+    margin: 0;
+    background: var(--page-bg);
+    color: #222;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 40px;
+    background: #fff;
+    box-shadow: var(--shadow);
+}
+
+.topbar h1 {
+    margin: 0;
+    color: var(--accent);
+    font-size: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: var(--accent);
+    background: transparent;
+}
+
+.btn.primary {
+    background: var(--accent);
+    color: white;
+    border-color: transparent;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 0 18px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.controls input, .controls select {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.slider-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.slider-btn {
+    background: transparent;
+    border: 1px solid #ae4f4f;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.slider {
+    flex: 1;
+    height: 180px;
+    background: linear-gradient(90deg, #f4f4f4, #fff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    position: relative;
+    padding: 10px;
+}
+
+.slider .slide {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    transition: transform .3s ease;
+}
+
+.slide-card {
+    width: 260px;
+    background: var(--card-bg);
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.slide-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card .meta .name {
+    font-weight: 700;
+}
+
+.card .meta .price {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.admin-container {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.form-section,.table-section {
+    background: var(--card-bg);
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+form label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+form input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.form-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 8px 10px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+}
+
+.actions-btn {
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    margin: 0 2px;
+}
+
+.edit-btn {
+    background: #fff8e6;
+    border: 1px solid rgb(168, 62, 127);
+    color: rgb(134, 23, 64);
+}
+
+.del-btn {
+    background: #fff0f0;
+    border: 1px solid rgb(168, 62, 127);
+    color:  rgb(134, 23, 64);
+}
+

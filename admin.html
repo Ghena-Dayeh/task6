@@ -1,0 +1,65 @@
+<!Doctype html>
+<html lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>لوحة التحكم - إدارة المنتجات</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body dir="rtl" class="page-root">
+
+    <header class="topbar">
+        <h1>لوحة التحكم</h1>
+        <nav>
+            <a href="index.html" class="btn">الواجهة الرئيسية</a>
+        </nav>
+    </header>
+
+    <main class="container admin-container">
+        <section class="form-section">
+            <h2>إضافة و تعديل منتج</h2>
+            <form id="productForm">
+                <input type="hidden" id="productId">
+                <label>الاسم
+                    <input id="name" required >
+                </label>
+                <label>السعر
+                    <input id="price" type="number" min="0" step="0.01" required >
+                </label>
+                <label>الفئة
+                    <input id="category" required >
+                </label>
+                <label>رابط الصورة
+                    <input id="image" required >
+                </label>
+                <div class="form-actions">
+                    <button type="submit" class="btn primary">حفظ</button>
+                    <!-- <button type="button" id="resetBtn" class="btn">مسح النموذج</button> -->
+                </div>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2>قائمة المنتجات</h2>
+            <table id="productsTable">
+                <thead>
+                    <tr>
+                        <th>الاسم</th>
+                        <th>الفئة</th>
+                        <th>السعر</th>
+                        <th>إجراءات</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

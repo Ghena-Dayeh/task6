@@ -1,0 +1,48 @@
+<!Doctype html>
+<html lang="ar">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>shop</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body dir="rtl" class="page-root">
+
+    <header class="topbar">
+        <h1>واجهة المتجر</h1>
+        <nav>
+            <a href="admin.html" class="btn">لوحة التحكم</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="controls">
+            <input id="searchInput" type="search" placeholder="ابحث عن المنتج...." >
+            <select id="categorySelect">
+                <option value="all">الفئات</option>
+                <option value="all">ملابس</option>
+                <option value="all">الكترونيات</option>
+            </select>
+            <select id="sortSelect">
+                <option value="none">ترتيب حسب</option>
+                <option value="price-asc">السعر: الأقل أولاً</option>
+                <option value="price-desc">السعر: الأكبر أولاً</option>
+            </select>
+        </section>
+
+        <section class="slider-section">
+            <button id="prevBtn" class="slider-btn"></button>
+            <div id="slider" class="slider" aria-live="polite"></div>
+            <button id="nextBtn" class="slider-btn"></button>
+        </section>
+
+        <section class="cards-grid" id="cardsGrid">
+            
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
